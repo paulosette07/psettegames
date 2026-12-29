@@ -1,0 +1,238 @@
+/* PSetteGames — Design Tokens & Utilitários Oficiais para HyperFrames (1080x1920 @ 30fps) */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@600;700&family=Montserrat:ital,wght@0,700;0,800;0,900;1,800;1,900&family=Orbitron:wght@700;800;900&display=swap');
+
+:root {
+  /* Dimensões e áreas seguras (Reels / TikTok / Shorts) */
+  --canvas-w: 1080px;
+  --canvas-h: 1920px;
+  --safe-top: 180px;
+  --safe-bottom: 300px;
+  --safe-left: 72px;
+  --safe-right: 150px;
+
+  /* Identidade Oficial PSetteGames (extraída de logo/) */
+  --color-brand: #0ddcfb;            /* Electric Racing Cyan — destaque sobre gameplay/escuro */
+  --color-brand-cyan-mid: #18c2e3;   /* Cyan intermediário — traços de velocidade */
+  --color-brand-secondary: #0976db;  /* Cobalt Racing Blue — primária em fundo claro */
+  --color-brand-cobalt-deep: #08549e;/* Cobalt sombra — profundidade */
+  --color-brand-royal: #1b4785;      /* Royal Blue — meio-tom do chassi */
+  --color-brand-navy: #0d1c2f;       /* Midnight Navy — tipografia em fundo claro / base */
+  --color-brand-navy-deep: #0b1727;  /* Ultra-Deep Navy — fundo escuro oficial */
+  --color-brand-silver: #abc0da;     /* Metallic Silver — bordas/detalhes sutis */
+  --color-brand-steel: #7a93a3;      /* Steel Gray — texto secundário */
+
+  --brand-gradient: linear-gradient(90deg, #0ddcfb 0%, #0976db 100%);
+  --brand-gradient-diag: linear-gradient(135deg, #0ddcfb 0%, #0976db 55%, #1b4785 100%);
+  --brand-glow: 0 0 24px rgba(13, 220, 251, 0.45);
+
+  /* Paleta Funcional (Legendas, Urgência e Cutaways) */
+  --color-text: #ffffff;
+  --color-text-on-light: #0d1c2d;
+  --color-stroke: #000000;
+  --color-highlight: #ffe600;
+  --color-highlight-warm: #facc15;
+  --color-danger: #ff2a2a;
+  --color-success: #22c55e;
+  --bg-dark: #0b1727;
+  --bg-paper: #f2f5f9;
+
+  /* Tipografia */
+  --font-display: 'Montserrat', system-ui, -apple-system, sans-serif;
+  --font-brand: 'Orbitron', 'Montserrat', sans-serif;
+  --font-impact: 'Anton', 'Montserrat', sans-serif;
+  --font-ui: 'Inter', system-ui, sans-serif;
+
+  /* Legendas e sombras */
+  --caption-size: 58px;
+  --caption-stroke: 8px #000000;
+  --caption-shadow: 0 6px 14px rgba(0, 0, 0, 0.85);
+  --card-shadow: 0 24px 60px rgba(11, 23, 39, 0.78);
+  --card-radius: 18px;
+}
+
+/* Gradiente inferior sutil (tom Midnight Navy) para legibilidade sobre gameplay */
+.psg-bottom-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    rgba(11, 23, 39, 0.78) 0%,
+    rgba(11, 23, 39, 0.30) 24%,
+    transparent 44%
+  );
+}
+
+/* Legenda padrão (MAIÚSCULA, stroke preto grosso, 2-4 palavras) */
+.psg-caption {
+  position: absolute;
+  left: var(--safe-left);
+  right: var(--safe-right);
+  top: 74%;
+  transform: translateY(-50%);
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: var(--caption-size);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  paint-order: stroke fill;
+  -webkit-text-stroke: var(--caption-stroke);
+  text-shadow: var(--caption-shadow);
+}
+
+.psg-caption--dinamico {
+  top: 58%;
+  font-style: italic;
+}
+
+/* Destaques de palavra-chave dentro da legenda ou hook */
+.psg-kw-yellow { color: var(--color-highlight); }
+.psg-kw-red    { color: var(--color-danger); text-shadow: 0 0 22px rgba(255, 42, 42, 0.55), var(--caption-shadow); }
+.psg-kw-brand,
+.psg-kw-blue   { color: var(--color-brand); text-shadow: 0 0 20px rgba(13, 220, 251, 0.45), var(--caption-shadow); }
+.psg-kw-green  { color: var(--color-success); }
+
+/* Stack cinético de Hook (Modo Dinâmico — ref-02) */
+.psg-hook-stack {
+  position: absolute;
+  left: var(--safe-left);
+  right: var(--safe-right);
+  top: 24%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 90px;
+  line-height: 0.98;
+  text-transform: uppercase;
+  color: var(--color-text);
+  paint-order: stroke fill;
+  -webkit-text-stroke: 12px var(--color-stroke);
+  text-shadow: 0 10px 24px rgba(0, 0, 0, 0.85);
+}
+
+.psg-hook-stack .psg-big {
+  font-size: 118px;
+}
+
+/* Capa / Box-art de jogo (Reveal e Leque — ref-01 / ref-06) */
+.psg-boxart {
+  width: 580px;
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow), 0 0 0 2px rgba(13, 220, 251, 0.35);
+  border: 3px solid rgba(171, 192, 218, 0.28);
+  object-fit: cover;
+}
+
+/* Fundos de cutaway oficiais PSetteGames */
+.psg-cutaway-dark {
+  background: radial-gradient(circle at 50% 35%, #172e55 0%, var(--color-brand-navy) 48%, var(--bg-dark) 100%);
+  color: var(--color-text);
+}
+
+.psg-cutaway-paper {
+  background: linear-gradient(180deg, #ffffff 0%, var(--bg-paper) 100%);
+  color: var(--color-text-on-light);
+}
+
+/* Barra de progresso com gradiente oficial PSetteGames */
+.psg-progress-wrap {
+  position: absolute;
+  left: 160px;
+  right: 160px;
+  bottom: 265px;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(171, 192, 218, 0.24);
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+}
+
+.psg-progress-fill {
+  width: 0%;
+  height: 100%;
+  background: var(--brand-gradient);
+  box-shadow: var(--brand-glow);
+  border-radius: 999px;
+}
+
+/* Badges / Pilulas de CTA (ex.: Seguir PSetteGames, categoria, preço) */
+.psg-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 26px;
+  border-radius: 999px;
+  font-family: var(--font-brand);
+  font-weight: 800;
+  font-size: 24px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bg-dark);
+  background: var(--brand-gradient);
+  box-shadow: var(--brand-glow);
+}
+
+/* === LOGOS OFICIAIS (usar assets otimizados de padrao-edicao/assets/) === */
+
+/* Marca d'água em imagem no rodapé (sempre logo-watermark.png sobre gameplay/escuro) */
+.psg-logo-watermark {
+  position: absolute;
+  left: 50%;
+  bottom: 118px;
+  transform: translateX(-50%);
+  width: 168px;
+  height: auto;
+  opacity: 0.94;
+  object-fit: contain;
+  pointer-events: none;
+  filter: drop-shadow(0 4px 14px rgba(11, 23, 39, 0.92));
+}
+
+/* Logo grande em cards/CTAs sobre fundo escuro (usar logo-dark-bg.png) */
+.psg-logo-dark-bg {
+  width: 420px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.72));
+}
+
+/* Logo grande em cutaways claros/papel (usar logo-light-bg.png) */
+.psg-logo-light-bg {
+  width: 420px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 18px rgba(13, 28, 45, 0.16));
+}
+
+/* Logo compacta dentro de CTA animado de Seguir */
+.psg-logo-cta {
+  width: 220px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 16px rgba(11, 23, 39, 0.85));
+}
+
+/* Fallback textual da marca (usar apenas se imagem da logo não estiver disponível) */
+.psg-watermark {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 138px;
+  text-align: center;
+  font-family: var(--font-brand);
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-brand);
+  paint-order: stroke fill;
+  -webkit-text-stroke: 5px var(--color-brand-navy-deep);
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.85);
+}

@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "1.1.0",
+  "brand": "PSetteGames",
+  "brandStyle": "Motorsport / Racing Gaming (Porsche azul, pista quadriculada, ciano elétrico + azul cobalto + navy profundo)",
+  "derivedFrom": [
+    "referencias/video-ref-01mp4.mp4",
+    "referencias/video-ref-02.mp4",
+    "referencias/video-ref-03.mp4",
+    "referencias/video-ref-04.mp4",
+    "referencias/video-ref-06.mp4",
+    "logo/logo-para-fundo-escuro.png",
+    "logo/logo-para-fundo-claro.png"
+  ],
+  "brandAssets": {
+    "originalsDir": "logo/",
+    "darkBg": {
+      "path": "padrao-edicao/assets/logo-dark-bg.png",
+      "source": "logo/logo-para-fundo-escuro.png",
+      "widthPx": 640,
+      "heightPx": 536,
+      "useOn": ["gameplay", "dark_cutaway", "end_card", "follow_cta"],
+      "recommendedWidthPx": { "cta": 220, "card": 420 }
+    },
+    "lightBg": {
+      "path": "padrao-edicao/assets/logo-light-bg.png",
+      "source": "logo/logo-para-fundo-claro.png",
+      "widthPx": 640,
+      "heightPx": 540,
+      "useOn": ["paper_cutaway", "light_card", "white_background"],
+      "recommendedWidthPx": { "cta": 220, "card": 420 }
+    },
+    "watermark": {
+      "path": "padrao-edicao/assets/logo-watermark.png",
+      "source": "logo/logo-para-fundo-escuro.png",
+      "widthPx": 260,
+      "heightPx": 218,
+      "renderWidthPx": 168,
+      "opacity": 0.94,
+      "bottomPx": 118,
+      "minClearSpacePx": 24
+    }
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "fps": 30,
+    "safeAreaPx": {
+      "top": 180,
+      "bottom": 300,
+      "left": 72,
+      "right": 150
+    }
+  },
+  "modes": {
+    "lista": {
+      "description": "Top 3-5 jogos, recomendações e comparativos (baseado em ref-01 e ref-06)",
+      "targetDurationSec": [75, 120],
+      "hookDurationSec": [2.5, 3.5],
+      "hookVisual": "card_fan",
+      "averageShotLengthSec": [3.0, 4.5],
+      "targetWpm": [175, 195],
+      "edgeTtsVoice": "pt-BR-AntonioNeural",
+      "edgeTtsRate": "+12%",
+      "captionYPercent": 74,
+      "showProgressBar": true,
+      "showChannelWatermark": true
+    },
+    "dinamico": {
+      "description": "Dicas rápidas, notícias e alertas de jogos grátis (baseado em ref-02 e ref-04)",
+      "targetDurationSec": [45, 65],
+      "hookDurationSec": [2.5, 3.5],
+      "hookVisual": "kinetic_stack",
+      "averageShotLengthSec": [1.4, 2.2],
+      "targetWpm": [195, 225],
+      "edgeTtsVoice": "pt-BR-AntonioNeural",
+      "edgeTtsRate": "+18%",
+      "captionYPercent": 58,
+      "showProgressBar": false,
+      "showChannelWatermark": true
+    },
+    "edit_showcase": {
+      "description": "Edit musical/cinemático sincronizado ao beat (baseado em ref-03)",
+      "targetDurationSec": [30, 60],
+      "fps": 60,
+      "beatSyncCuts": true,
+      "whiteFlashOnBeat": true
+    }
+  },
+  "colors": {
+    "brandPrimary": "#0DDCFB",
+    "brandCyanMid": "#18C2E3",
+    "brandSecondary": "#0976DB",
+    "brandCobaltDeep": "#08549E",
+    "brandRoyal": "#1B4785",
+    "brandNavy": "#0D1C2F",
+    "brandNavyDeep": "#0B1727",
+    "brandSilver": "#ABC0DA",
+    "brandSteel": "#7A93A3",
+    "brandGradient": "linear-gradient(90deg, #0DDCFB 0%, #0976DB 100%)",
+    "textPrimary": "#FFFFFF",
+    "textOnLight": "#0D1C2D",
+    "textStroke": "#000000",
+    "highlight": "#FFE600",
+    "highlightWarm": "#FACC15",
+    "danger": "#FF2A2A",
+    "success": "#22C55E",
+    "bgDark": "#0B1727",
+    "bgPaper": "#F2F5F9",
+    "bottomScrim": "rgba(11, 23, 39, 0.78)"
+  },
+  "typography": {
+    "primaryFont": "Montserrat",
+    "primaryWeights": [800, 900],
+    "brandFont": "Orbitron",
+    "brandWeights": [700, 800, 900],
+    "impactFont": "Anton",
+    "uiFont": "Inter",
+    "googleFontsImport": "https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@600;700&family=Montserrat:ital,wght@0,700;0,800;0,900;1,800;1,900&family=Orbitron:wght@700;800;900&display=swap",
+    "captions": {
+      "uppercase": true,
+      "fontSizePx": 58,
+      "lineHeight": 1.08,
+      "letterSpacingEm": -0.02,
+      "strokeWidthPx": 8,
+      "maxWordsPerBlock": 4,
+      "maxLines": 2,
+      "highlightKeywordsPerPhrase": 1
+    },
+    "hookStack": {
+      "fontSizePx": 92,
+      "emphasisFontSizePx": 116,
+      "lineHeight": 0.98
+    }
+  },
+  "motion": {
+    "boxArtReveal": {
+      "durationSec": 0.32,
+      "holdSec": 1.4,
+      "exitSec": 0.2,
+      "easeIn": "back.out(1.7)",
+      "easeOut": "power2.in",
+      "widthPx": 580,
+      "borderRadiusPx": 18
+    },
+    "cardFanHook": {
+      "staggerSec": 0.14,
+      "durationSec": 0.3,
+      "anglesDeg": [-16, -8, 0, 8, 16],
+      "ease": "back.out(1.5)"
+    },
+    "kineticWordIn": {
+      "durationSec": 0.16,
+      "fromScale": 1.24,
+      "ease": "power4.out"
+    },
+    "captionPop": {
+      "durationSec": 0.1,
+      "fromScale": 0.92,
+      "ease": "power2.out"
+    },
+    "punchIn": {
+      "durationSec": 0.2,
+      "toScale": 1.08,
+      "ease": "power3.out"
+    },
+    "slowCameraDrift": {
+      "fromScale": 1.0,
+      "toScale": 1.05,
+      "ease": "none"
+    },
+    "transitions": {
+      "default": "hard_cut",
+      "sectionChange": { "type": "whip_slide_blur", "durationSec": 0.24, "ease": "power4.inOut" },
+      "beatHit": { "type": "white_flash", "durationSec": 0.14, "ease": "power2.out" },
+      "audioOverlapSec": 0.2
+    }
+  },
+  "audio": {
+    "targetIntegratedLufs": -14.0,
+    "maxTruePeakDbtp": -1.0,
+    "maxSilenceGapMs": 220,
+    "voiceTargetLufs": -14.5,
+    "bgmDuckRelativeDb": -20,
+    "sfxRelativeDb": {
+      "whoosh": -12,
+      "pop": -10,
+      "impact": -8,
+      "click": -10,
+      "riser": -14
+    },
+    "export": {
+      "codec": "aac",
+      "sampleRateHz": 48000,
+      "channels": 2,
+      "bitrate": "192k"
+    }
+  },
+  "whisper": {
+    "engine": "whisper.cpp-vulkan",
+    "gpu": "AMD Radeon RX 9070 XT",
+    "executable": "C:/dev/PSetteGames/tools/whisper-vulkan/whisper-cli.exe",
+    "defaultModel": "C:/dev/PSetteGames/tools/whisper-vulkan/models/ggml-base.bin",
+    "language": "pt"
+  }
+}

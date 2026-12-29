@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PSetteGames — Creator Studio & Legal</title>
+    <style>
+      :root {
+        --bg: #0b1727;
+        --card: #0d1c2f;
+        --cyan: #0ddcfb;
+        --blue: #0976db;
+        --text: #f8fafc;
+        --muted: #abc0da;
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        background: radial-gradient(circle at 50% 15%, #172e55 0%, var(--bg) 65%);
+        color: var(--text);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 32px 20px;
+      }
+      main {
+        max-width: 720px;
+        width: 100%;
+        background: rgba(13, 28, 47, 0.9);
+        border: 1px solid rgba(13, 220, 251, 0.3);
+        border-radius: 20px;
+        padding: 40px 32px;
+        text-align: center;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      }
+      h1 {
+        font-size: 2rem;
+        letter-spacing: 0.04em;
+        margin-bottom: 12px;
+        background: linear-gradient(90deg, var(--cyan), var(--blue));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      p { color: var(--muted); line-height: 1.65; margin-bottom: 28px; }
+      .links { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+      a.btn {
+        display: inline-block;
+        padding: 12px 24px;
+        border-radius: 999px;
+        text-decoration: none;
+        font-weight: 700;
+        color: var(--bg);
+        background: linear-gradient(90deg, var(--cyan), var(--blue));
+      }
+      a.btn.secondary {
+        color: var(--text);
+        background: transparent;
+        border: 1px solid rgba(13, 220, 251, 0.5);
+      }
+      footer { margin-top: 28px; font-size: 0.85rem; color: #7a93a3; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>PSetteGames</h1>
+      <p>
+        Gaming short-form audiovisual production &amp; authorized multi-platform publishing workflow
+        for YouTube Shorts, TikTok, and Instagram Reels.
+      </p>
+      <div class="links">
+        <a class="btn" href="terms.html">Terms of Service</a>
+        <a class="btn secondary" href="privacy.html">Privacy Policy</a>
+      </div>
+      <footer>&copy; 2026 PSetteGames · Official Documentation</footer>
+    </main>
+  </body>
+</html>
